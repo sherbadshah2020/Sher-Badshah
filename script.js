@@ -1,5 +1,5 @@
 const typing = document.getElementById("typing");
-const words = ["Web Developer", "Designer", "Programmer", "Creative Learner"];
+const words = ["Statistician","Web Developer", "Designer", "Programmer", "Creative Learner"];
 let wordIndex = 0, charIndex = 0, deleting = false;
 
 function typeEffect(){
